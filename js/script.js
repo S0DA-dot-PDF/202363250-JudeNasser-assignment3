@@ -155,7 +155,7 @@ const projects = [
         {
         name: "KFUPM Bachelor",
         description: "I am currently fighting for my degree at KFUPM. I accept all prayers and thoughts.",
-        link: "https://youtu.be/…",
+        link: "https://youtu.be/kIte0CuJZ5E?si=nR-3APooYGZyGRfh",
         linkText: "You don't know KFUPM?!",
         image: "assets/images/kfupmPicture.png",
         category: "academic"
