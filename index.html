@@ -44,7 +44,9 @@
         <label for="sortOrder">Sort by:</label>
         <select id="sortOrder">
             <option value="asc">A - Z</option>
-            <option value="desc ">Z - A</option>
+            <option value="desc">Z - A</option>
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
         </select>
         <div class="projects"> </div>
    
@@ -70,17 +72,8 @@
             <p id="errorMessage" aria-live="polite"></p>
 
             <button id="themeToggle" aria-pressed="false">Night mode</button>
+            <p id="visitTimer"></p>
         </footer>
-
-
-
-
-
-
-
-
-
-        
 
     <script src="js/script.js" defer></script>
     </body>
