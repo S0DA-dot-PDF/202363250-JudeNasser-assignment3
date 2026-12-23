@@ -73,12 +73,13 @@ header {
   align-items: center;
 }
 
-/* the two cards go side by side here */
+/* the cards go side by side here */
 .projects {
   display: flex;
   flex-wrap: wrap;        /* they stack on small screens */
   gap: 2rem;
   align-items: flex-start; /* one card can't stretch the other */
+  justify-content: center;
 }
 
 /* each card is its own column inside the row */
@@ -86,6 +87,8 @@ header {
   display: flex;
   flex-direction: column;
   flex: 1 1 300px;        /* wants 300px, grows to fill */
+  max-width: 420px;       /* a card alone on its row stays card-sized */
+  box-sizing: border-box;
   padding: 10px;
   border: 4px solid var(--accent);
   border-radius: 10px;
