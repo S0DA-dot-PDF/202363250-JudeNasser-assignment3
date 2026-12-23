@@ -131,6 +131,8 @@ image.classList.add("cardPicture")
 const link = document.createElement("a");
 link.href = project.link;
 link.textContent = project.linkText;
+link.target = "_blank";
+link.rel = "noopener noreferrer";
 
 const category = document.createElement("p");
 category.textContent = project.category;
